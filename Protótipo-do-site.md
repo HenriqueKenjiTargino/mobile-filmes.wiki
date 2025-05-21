@@ -1,1 +1,12 @@
 aqui está o protótipo site:
+![image](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/tela%20inicial.png)
+![image](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/ainda-estou-aqui-infor.png)
+![image](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/ainda-estou-aqui-infor2.png)
+![image](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/ainda-estou-aqui-img.png)
+![image](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/tela%20inicial.png)
+![image](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/tela%20inicial.png)
+![image](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/tela%20inicial.png)
+![image](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/tela%20inicial.png)
+![image](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/tela%20inicial.png)
+![image](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/tela%20inicial.png)
+![image](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/tela%20inicial.png)
