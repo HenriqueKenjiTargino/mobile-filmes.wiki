@@ -1,4 +1,5 @@
 aqui está o protótipo site:
+
 ![image](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/tela%20inicial.png)
 
 ![image](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/ainda-estou-aqui-infor.png)
@@ -15,9 +16,10 @@ aqui está o protótipo site:
 
 ![image](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/pijama-img.png)
 
+![image](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/assassin's-infor.png)
+
+![image](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/assassin's-img.png)
+
 ![image](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/warcraft-infor.png)
 
 ![image](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/warcraft-img.png)
-
-![image](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/tela%20inicial.png)
-![image](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/tela%20inicial.png)
