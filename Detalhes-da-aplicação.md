@@ -1,1 +1,1 @@
-s
+Vamos aplicar funções de navegação, na página inicial onde ao clicar em algum filme, o usuário será levado para as páginas de informações e galeria de imagens do respectivo filme. Ainda na navegação, cada página terá um botão chamado 'inicio', que levara o usuário para a página inicial novamente.
