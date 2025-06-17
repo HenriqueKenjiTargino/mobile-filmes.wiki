@@ -1,4 +1,4 @@
-aqui está o protótipo site:
+aqui está o protótipo do aplicativo:
 
 ![image](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/tela%20inicial.png)
 
