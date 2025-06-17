@@ -1,4 +1,3 @@
-# aplicativo mobile:
 ## Tela inicial:
 
 ![image](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/tela-inicial-app.png)
@@ -18,4 +17,6 @@
 ![image](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/código-app2.png)
 
 ## Vídeo de demonstração:
+
+![](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/aplicativo%20video.mp4)
 
