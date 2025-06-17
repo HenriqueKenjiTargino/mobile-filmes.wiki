@@ -18,5 +18,5 @@
 
 ## Vídeo de demonstração:
 
-![](https://github.com/HenriqueKenjiTargino/mobile-filmes/blob/main/aplicativo%20video.mp4)
+https://github.com/user-attachments/assets/9b929e2a-fd43-4b96-94fb-c95a4228b313
 
